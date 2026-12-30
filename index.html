@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transparency: hire the person who actually showed up</title>
-<meta name="description" content="Transparency is an interview platform that blocks unauthorized AI tools during interviews and turns every round into clear, evidence-based feedback. Coming soon.">
+<meta name="description" content="Transparency is an interview platform that blocks unauthorized AI tools during interviews and turns every round into clear, evidence-based feedback.">
 <meta property="og:title" content="Transparency">
-<meta property="og:description" content="Make sure the person you evaluate is the person you’d actually hire. Join the waitlist.">
+<meta property="og:description" content="Make sure the person you evaluate is the person you’d actually hire. Download the desktop app.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='14' y='14' width='72' height='72' rx='18' fill='%232440e8'/%3E%3Crect x='34' y='34' width='32' height='32' rx='8' fill='%23eef2f7' fill-opacity='.85'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,6 +83,14 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.6vw,42px);lin
 .join .wrap{text-align:center}
 .join p{margin-left:auto;margin-right:auto;max-width:34em}
 .join .cta{margin-top:0}
+.dl{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.dl .cta{min-width:150px;text-align:center}
+.join small{display:block;margin-top:24px;color:var(--muted);font-size:15px}
+.join small a,footer a{color:var(--cobalt)}
+nav{display:flex;align-items:center;gap:20px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav a:not(.pill):hover{color:var(--cobalt)}
+a.pill:hover{background:var(--cobalt);color:#fff}
 
 footer{padding:32px 0;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
@@ -105,7 +113,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><i aria-hidden="true"></i>Transparency</a>
-    <span class="pill">Coming soon</span>
+    <nav><a href="login.html">Log in</a><a class="pill" href="signup.html">Sign up</a></nav>
   </div>
 </header>
 
@@ -114,7 +122,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div>
       <h1>Hire the person who actually showed up.</h1>
       <p class="lede">Transparency is the interview platform that blocks unauthorized AI tools and other outside aids, then turns every round into clear, evidence-based feedback for your hiring team.</p>
-      <a class="cta" href="#waitlist">Join the waitlist</a>
+      <a class="cta" href="#download">Download the app</a>
     </div>
 
     <figure class="session" aria-label="Example interview session log">
@@ -167,11 +175,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
   </section>
 
-  <section class="join" id="waitlist">
+  <section class="join" id="download">
     <div class="wrap">
-      <h2>Be first in line.</h2>
-      <p>We’re opening access to a small group of hiring teams first. Tell us a bit about yours and we’ll be in touch when Transparency is ready.</p>
-      <a class="cta" href="https://docs.google.com/forms/d/1S4QMvMlLxMPTnT8D5pXfSwWfZz_Hz6RdVMc7lbymzwI/viewform" target="_blank" rel="noopener">Join the waitlist</a>
+      <h2>Download Transparency.</h2>
+      <p>Get the desktop app for your platform. Builds are hosted on GitHub.</p>
+      <div class="dl">
+        <a class="cta" href="https://github.com/Transparency-IO/Desktop-app" target="_blank" rel="noopener">macOS</a>
+        <a class="cta" href="https://github.com/Transparency-IO/Desktop-app" target="_blank" rel="noopener">Windows</a>
+        <a class="cta" href="https://github.com/Transparency-IO/Desktop-app" target="_blank" rel="noopener">Linux</a>
+      </div>
+      <small>Already have an account? <a href="login.html">Log in</a> or <a href="signup.html">create one</a>.</small>
     </div>
   </section>
 </main>
@@ -179,7 +192,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <footer>
   <div class="wrap">
     <span>© <script>document.write(new Date().getFullYear())</script> Transparency</span>
-    <span>Interviews you can trust.</span>
+    <span>Founders: <a href="mailto:founders@hirewithtransparency.com">founders@hirewithtransparency.com</a></span>
+    <span>Support: <a href="mailto:support@hirewithtransparency.com">support@hirewithtransparency.com</a></span>
   </div>
 </footer>
 </body>

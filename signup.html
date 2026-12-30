@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="app.css"><title>Sign up | Transparency</title></head><body>
+<header><a class="logo" href="index.html"><i aria-hidden="true"></i>Transparency</a><nav><a href="index.html#download">Download</a><a href="login.html">Log in</a></nav></header>
+<main class="card"><h1>Create your account</h1><p class="sub">Start running interviews you can trust.</p><div class="notice" id="note" hidden>Preview mode: connect your backend in app.js to enable this form.</div>
+<form data-endpoint="/api/signup" data-next="meetings.html">
+<label for="name">Full name</label><input id="name" name="name" autocomplete="name" required>
+<label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="password">Password</label><input id="password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+<label for="confirm">Confirm password</label><input id="confirm" name="confirm" type="password" minlength="8" autocomplete="new-password" required>
+<button type="submit">Sign up</button><p class="msg" role="status"></p></form>
+<p class="switch">Already have an account? <a href="login.html">Log in</a></p></main>
+<script src="app.js"></script></body></html>

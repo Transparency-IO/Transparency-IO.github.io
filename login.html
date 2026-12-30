@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="app.css"><title>Log in | Transparency</title></head><body>
+<header><a class="logo" href="index.html"><i aria-hidden="true"></i>Transparency</a><nav><a href="index.html#download">Download</a><a href="signup.html">Sign up</a></nav></header>
+<main class="card"><h1>Welcome back</h1><p class="sub">Log in to schedule and review interviews.</p><div class="notice" id="note" hidden>Preview mode: connect your backend in app.js to enable this form.</div>
+<form data-endpoint="/api/login" data-next="meetings.html">
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+<button type="submit">Log in</button><p class="msg" role="status"></p></form>
+<p class="switch">New to Transparency? <a href="signup.html">Create an account</a></p></main>
+<script src="app.js"></script></body></html>
